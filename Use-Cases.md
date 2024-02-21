@@ -1,5 +1,7 @@
 # Сценарии использования и макет
 ## Ссылка на макет: https://www.figma.com/file/2rGR8GjpNSTV1iwVqPMlXd/android-moevm?type=design&node-id=0%3A1&mode=design&t=wss7Y3b1yI8zV1ev-1
+![android moevm-1](https://github.com/moevm/adfmp1h24-patients/assets/72502182/9231dd0a-336b-4d52-80d9-cd266cf7d260)
+
 
 # Действующее лицо: пациент
 ## Вход
